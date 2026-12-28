@@ -4,7 +4,7 @@
 
 Plugins for [Daintree](https://daintree.org), published by Digital Frontier. Add the catalog once, then install any plugin from inside Daintree.
 
-![in the catalog: 16](https://img.shields.io/badge/in%20the%20catalog-16-163325?style=flat-square&labelColor=292828) ![Daintree: ≥ 0.54](https://img.shields.io/badge/Daintree-%E2%89%A5%200.54-163325?style=flat-square&labelColor=292828) ![archives: sha256 pinned](https://img.shields.io/badge/archives-sha256%20pinned-163325?style=flat-square&labelColor=292828)
+![in the catalog: 16](https://img.shields.io/badge/in%20the%20catalog-16-163325?style=flat-square&labelColor=292828) ![Daintree: ≥ 0.55](https://img.shields.io/badge/Daintree-%E2%89%A5%200.55-163325?style=flat-square&labelColor=292828) ![archives: sha256 pinned](https://img.shields.io/badge/archives-sha256%20pinned-163325?style=flat-square&labelColor=292828)
 
 [Catalog page](https://digital-frontier-lda.github.io/daintree-plugin-catalog/) · [Add the catalog](#add-the-catalog) · [Agents](#the-agents) · [FAQ](#faq)
 
@@ -52,7 +52,7 @@ Every install shows its preview first. Nothing runs until you pick an agent.
 | ![](./agents/minimax-code.svg) | [**MiniMax Code**](https://github.com/Digital-Frontier-LDA/daintree-plugin-minimax-code) | `mcode` | `npm i -g @minimax-ai/code` | Core · [v0.5.1](https://github.com/Digital-Frontier-LDA/daintree-plugin-minimax-code/releases/download/v0.5.1/digitalfrontier.minimax-code-0.5.1.dntr) |
 | ![](./agents/omp.svg) | [**Oh My Pi**](https://github.com/Digital-Frontier-LDA/daintree-plugin-omp) | `omp` | `npm i -g @oh-my-pi/pi-coding-agent` | **Full** · [v0.5.1](https://github.com/Digital-Frontier-LDA/daintree-plugin-omp/releases/download/v0.5.1/digitalfrontier.omp-0.5.1.dntr) |
 | ![](./agents/openclaw.svg) | [**OpenClaw**](https://github.com/Digital-Frontier-LDA/daintree-plugin-openclaw) | `openclaw` | `npm i -g openclaw` | Core · [v0.4.1](https://github.com/Digital-Frontier-LDA/daintree-plugin-openclaw/releases/download/v0.4.1/digitalfrontier.openclaw-0.4.1.dntr) |
-| ![](./agents/pi.svg) | [**Pi**](https://github.com/Digital-Frontier-LDA/daintree-plugin-pi) | `pi` | `npm i -g @earendil-works/pi-coding-agent` | **Full** · [v0.3.2](https://github.com/Digital-Frontier-LDA/daintree-plugin-pi/releases/download/v0.3.2/digitalfrontier.pi-0.3.2.dntr) |
+| ![](./agents/pi.svg) | [**Pi**](https://github.com/Digital-Frontier-LDA/daintree-plugin-pi) | `pi` | `npm i -g @earendil-works/pi-coding-agent` | **Full** · [v0.5.0](https://github.com/Digital-Frontier-LDA/daintree-plugin-pi/releases/download/v0.5.0/digitalfrontier.pi-0.5.0.dntr) |
 | ![](./agents/qoder.svg) | [**Qoder**](https://github.com/Digital-Frontier-LDA/daintree-plugin-qoder) | `qoder` | `npm i -g @qoder-ai/qodercli` | Core · [v0.4.1](https://github.com/Digital-Frontier-LDA/daintree-plugin-qoder/releases/download/v0.4.1/digitalfrontier.qoder-0.4.1.dntr) |
 | ![](./agents/rovo-dev.svg) | [**Rovo Dev**](https://github.com/Digital-Frontier-LDA/daintree-plugin-rovo-dev) | `acli` | Atlassian CLI, then `acli rovodev` | Core · [v0.5.1](https://github.com/Digital-Frontier-LDA/daintree-plugin-rovo-dev/releases/download/v0.5.1/digitalfrontier.rovo-dev-0.5.1.dntr) |
 

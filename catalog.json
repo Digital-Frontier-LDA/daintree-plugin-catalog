@@ -133,9 +133,9 @@
     {
       "id": "digitalfrontier.pi",
       "repo": "https://github.com/Digital-Frontier-LDA/daintree-plugin-pi",
-      "version": "0.3.2",
-      "url": "https://github.com/Digital-Frontier-LDA/daintree-plugin-pi/releases/download/v0.3.2/digitalfrontier.pi-0.3.2.dntr",
-      "sha256": "ba96e04b623ed5e17700af721fc83e812e73038aed027811ff82509b4d806189",
+      "version": "0.5.0",
+      "url": "https://github.com/Digital-Frontier-LDA/daintree-plugin-pi/releases/download/v0.5.0/digitalfrontier.pi-0.5.0.dntr",
+      "sha256": "4af928f95a27e73c784974dd822287eca910ed13f71e72892494236069e19c77",
       "capabilities": [
         "agent:register"
       ]
