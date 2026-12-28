@@ -87,7 +87,7 @@ class GeneratedFiles(unittest.TestCase):
         self.assertEqual(sum(line.startswith("# ") for line in self.readme.splitlines()), 1)
         self.assertNotRegex(about, r"^[#!\[]|\n")   # one line of prose
         self.assertEqual(re.findall(r"!\[([^\]]*)\]\(https://img\.shields\.io/badge/", badges),
-                         [f"in the catalog: {len(self.entries)}", "Daintree: ≥ 0.54", "archives: sha256 pinned"])
+                         [f"in the catalog: {len(self.entries)}", "Daintree: ≥ 0.55", "archives: sha256 pinned"])
         self.assertEqual(re.findall(r"\[([^\]]+)\]\(([^)]+)\)", links),
                          [("Catalog page", PAGE), ("Add the catalog", "#add-the-catalog"),
                           ("Agents", "#the-agents"), ("FAQ", "#faq")])
